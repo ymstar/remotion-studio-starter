@@ -1,0 +1,23 @@
+本目录所有字体均采用 SIL Open Font License 1.1（OFL-1.1）开源许可协议，允许随视频工程免费商用与再分发，不得单独售卖字体文件本身。
+
+## 字体清单与许可证
+
+1. **Noto Sans SC（思源黑体，字重 500 / 700 / 900，按 latin / sc 分包）**
+   - 来源：Fontsource `noto-sans-sc`
+   - 版权：Copyright 2014-2021 Adobe / Google Noto Project Authors
+   - 许可证：SIL OFL 1.1，全文见 [OFL.txt](./OFL.txt)
+
+2. **Noto Serif SC Black（思源宋体 900，按 Unicode 范围分片存储于 `NotoSerifSC-900/`）**
+   - 来源：Google Noto Fonts（按 Unicode-range 分片，支持浏览器按需加载）
+   - 版权：Copyright 2022 The Noto Project Authors
+   - 许可证：SIL OFL 1.1，全文见 [OFL.txt](./OFL.txt)
+
+3. **JetBrains Mono（字重 500 / 700）**
+   - 来源：Fontsource `jetbrains-mono`
+   - 版权：Copyright 2020 The JetBrains Mono Project Authors
+   - 许可证：SIL OFL 1.1，全文见 [OFL.txt](./OFL.txt)
+
+4. **Smiley Sans（得意黑，字重 400）**
+   - 来源：atelierAnchor（https://github.com/atelier-anchor/smiley-sans）
+   - 版权：Copyright (c) 2022--2024, atelierAnchor，保留字体名称 `Smiley` 与 `得意黑`
+   - 许可证：SIL OFL 1.1，全文见 [SmileySans-LICENSE.txt](./SmileySans-LICENSE.txt)

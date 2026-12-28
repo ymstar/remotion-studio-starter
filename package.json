@@ -7,7 +7,9 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "render": "remotion render HelloStudio16x9 out/hello-studio.mp4",
+    "render:fonts": "remotion render FontShowcase16x9 out/font-showcase.mp4",
     "still": "remotion still HelloStudio16x9 out/hello-studio-f60.png --frame=60",
+    "still:fonts": "remotion still FontShowcase16x9 out/font-showcase-f120.png --frame=120",
     "typecheck": "tsc --noEmit",
     "upgrade": "remotion upgrade"
   },
