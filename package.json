@@ -1,0 +1,25 @@
+{
+  "name": "remotion-studio-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter Remotion motion graphics repository built step-by-step with AI Agents.",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render HelloStudio16x9 out/hello-studio.mp4",
+    "still": "remotion still HelloStudio16x9 out/hello-studio-f60.png --frame=60",
+    "typecheck": "tsc --noEmit",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@remotion/fonts": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "typescript": "5.9.3"
+  }
+}
